@@ -18,23 +18,20 @@ import Footer from '../components/Footer.astro';
   <main>
     <Hero />
     <WhatsNew
-      title="DC Current Accuracy Spec Update"
-      media={{ kind: 'youtube', videoId: 'cXx_XG23uHY', title: 'PSU-EXT calibrated current readings compared with a RIGOL DM858E' }}
-      href="https://www.youtube.com/watch?v=cXx_XG23uHY"
-      linkLabel="Watch the Measurement Demo on YouTube"
+      title="PSU-EXT on Kerry Wong’s Bench"
+      media={{ kind: 'youtube', videoId: 'ao5vfyyyL8I', title: 'Kerry Wong reviews the PSU-EXT prototype' }}
+      href="https://www.youtube.com/watch?v=ao5vfyyyL8I"
+      linkLabel="Watch the Full Review on YouTube"
     >
-      <p>Our current-accuracy specification had been TBD. Not anymore.</p>
+      <p>Kerry Wong takes a closer look at the PSU-EXT prototype in his latest video review.</p>
       <p>
-        After calibration, we compared PSU-EXT current readings with a RIGOL DM858E
-        bench multimeter, and the results are exciting!
+        From a hardware teardown to hands-on testing, Kerry explores live measurements,
+        overcurrent protection, JavaScript automation, and remote control over USB and Wi-Fi.
       </p>
       <p>
-        PSU-EXT measures current with 0.0001 A resolution. Our measured prototype accuracy is:
+        A big thank you to Kerry for taking the time to test PSU-EXT and share his experience
+        with the electronics community!
       </p>
-      <ul class="list-disc space-y-2 pl-5">
-        <li>±(0.5% of reading + 0.5 mA) from 20 mA to 500 mA</li>
-        <li>±(1.5% of reading + 0.2 mA) from 1 mA to below 20 mA</li>
-      </ul>
     </WhatsNew>
     <WhyPsuExt />
     <Applications />
