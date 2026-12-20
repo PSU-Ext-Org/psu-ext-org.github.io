@@ -20,7 +20,7 @@ const { title, media, href, linkLabel } = Astro.props;
     <div class="overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-slate-200">
       {media.kind === 'youtube' ? (
         <iframe
-          src={`https://www.youtube-nocookie.com/embed/${media.videoId}`}
+          src={`https://www.youtube.com/embed/${media.videoId}`}
           title={media.title}
           loading="lazy"
           allow="clipboard-write; encrypted-media; picture-in-picture; fullscreen"
@@ -37,7 +37,12 @@ const { title, media, href, linkLabel } = Astro.props;
       <div class="mt-4 space-y-4 leading-relaxed text-slate-600">
         <slot />
       </div>
-      <a href={href} class="mt-6 inline-flex items-center gap-2 font-semibold text-teal-700 hover:text-teal-800">
+      <a
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mt-6 inline-flex items-center gap-2 font-semibold text-teal-700 hover:text-teal-800"
+      >
         {linkLabel}
         <svg viewBox="0 0 24 24" class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
